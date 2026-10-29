@@ -11,14 +11,15 @@ which uses play events API `1.1`.
 
 | Page | What it covers |
 |------|----------------|
-| [Local API](Local-API) | The endpoints the sample calls, the play event format (API `1.1`), replies and limits, and where the sample implements each rule. |
+| [Local API](Local-API) | Where the API reference lives, and where the sample implements each rule. |
 
 ## Start here
 
 1. Read the repository [README](https://github.com/lamasatech/displaypulse-cms-integration-sample#readme):
    prerequisites, how to use each screen, restarts and pending events, troubleshooting and
    limitations.
-2. Read the [Local API](Local-API) page before you write your own client.
+2. Read the [API reference](https://displaypulse.com/docs/audience/campaign-integration/api-reference/)
+   on the DisplayPulse developer site before you write your own client.
 
 ## Key rules in one place
 
