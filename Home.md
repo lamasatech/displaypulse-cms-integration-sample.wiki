@@ -35,8 +35,3 @@ which uses play events API `1.1`.
   measured.
 - Read `/audience/current` no more than once per second per token, and give each app its own token.
 - Treat `null` figures as "no data", never as zero.
-
-## Upgrading from 1.0.0
-
-1.0.1 is signed with a new key, so Android cannot install it over 1.0.0. Send or discard any
-pending event in 1.0.0, uninstall it, install 1.0.1, and enter the site token again.
